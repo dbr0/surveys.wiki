@@ -1,4 +1,3 @@
-Welcome to the surveys wiki!
 Add to your Laravel project:
 
 In `composer.json` under `"require"` add: `"dbr0/surveys": "^0.0.5"`.
